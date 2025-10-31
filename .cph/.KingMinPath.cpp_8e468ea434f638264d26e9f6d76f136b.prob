@@ -1,0 +1,1 @@
+{"name":"Local: KingMinPath","url":"c:\\Users\\Lenovo\\Desktop\\algo\\rec\\KingMinPath.cpp","tests":[{"id":1756730176430,"input":"0 2 2 1 3\n3 1 1 1 1\n2 1 0 2 1\n1 2 1 1 2\n0 1 2 3 4\n","output":"6"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\Lenovo\\Desktop\\algo\\rec\\KingMinPath.cpp","group":"local","local":true}
